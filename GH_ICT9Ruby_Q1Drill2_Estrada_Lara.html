@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Q1 Drill 2</title>
+
+	<!-- google fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+	<style type="text/css">
+		body{
+			font-family: "Libre Baskerville", sans-serif;
+		}
+
+	body{
+		border: 20px solid #294C60;;
+	}
+
+	body{
+		border-radius: 18px 18px 18px 18px;
+	-webkit-border-radius: 18px 18px 18px 18px;
+	-moz-border-radius: 18px 18px 18px 18px;
+	}
+
+	form{
+		padding:15px;
+		border-radius:15px;
+	}
+
+</style>
+	
+</head>
+
+<body>
+
+<form>
+	<fieldset>
+	<h1>Music Recommendation Form</h1>
+
+	<label for="name">Your Name:</label><br>
+		<input type="text" id="name" name="name" placeholder="Enter your fullname"><br>
+	<label for="email">Your Email:</label><br>
+		<input type="text" id="email" name="email" placeholder="Enter your email"><br>
+	<label for="music">Reccomended Music Title:</label><br>
+		<input type="text" id="music" name="music"><br>
+	<label for="recco">Why do you recommend it?:</label><br>
+		<input type="text" id="reco" name="reco" placeholder="feedback here..."><br>
+
+			<!-- Genres -->
+		<fieldset>
+	<legend><h3>Genres (select all that apply):</h3></legend>
+
+	<input type="checkbox" id="op1" name="op1" value="Pop">
+		<label for="op1">Pop</label>
+	<input type="checkbox" id="op2" name="op2" value="Heavy Metal">
+		<label for="op2">Heavy Metal</label>
+	<input type="checkbox" id="op3" name="op3" value="Rock">
+		<label for="op3">Rock</label>
+	<input type="checkbox" id="op4" name="op4" value="Grunge">
+		<label for="op4">Grunge</label>
+	<input type="checkbox" id="op5" name="op5" value="Jazz">
+		<label for="op5">Jazz</label>
+	<input type="checkbox" id="op6" name="op6" value="Classical">
+		<label for="op6">Classical</label>
+
+
+		<!-- Rating -->
+	<legend><h3>Rating:</h3></legend>
+	<input type="radio" id="op1" name="op1" value="1">
+		<label for="op1">1</label>
+	<input type="radio" id="op2" name="op2" value="2">
+		<label for="op2">2</label>
+	<input type="radio" id="op3" name="op3" value="3">
+		<label for="op3">3</label>
+	<input type="radio" id="op4" name="op4" value="4">
+		<label for="op4">4</label>
+	<input type="radio" id="op5" name="op5" value="5">
+		<label for="op5">5 (Best)</label><br>
+
+
+		<!-- Where did you hear it -->
+	<legend><h3>Where did you hear it?</h3></legend>
+	<textarea>Text here</textarea><br>
+	<input type="submit" value="Submit">
+
+	</fieldset>
+
+<center><input type="submit" value="Submit Recommendation"></center>
+	
+	</fieldset>
+
+</form>
+
+</body>
+</html>
